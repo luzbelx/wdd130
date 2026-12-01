@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,9 +12,8 @@
 
 <body>
 
-  <!-- HEADER (same as other pages) -->
   <header class="header-grid">
-    <img src="images/logo.png" alt="Rafting Logo" loading="lazy">
+    <img src="images/logo.png" alt="Rafting Adventure Company Logo">
     <nav>
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
@@ -25,12 +25,10 @@
   <main>
 
     <h1>Contact White Water Rafting</h1>
-    <!--COMPANY NAME-->
 
     <h2>White Water Rafting Company</h2>
 
-    <!-- COMPANY INFO -->
-
+    <!-- COMPANY INFORMATION -->
     <section class="contact-info">
       <h2>Company Information</h2>
       <p><strong>Address:</strong> 123 River Road, Adventure City</p>
@@ -38,42 +36,40 @@
       <p><strong>Email:</strong> contact@rafting.com</p>
     </section>
 
-    
-
     <!-- GOOGLE MAP -->
     <section class="map">
       <h2>Our Location</h2>
-      <iframe 
+      <iframe
         src="https://maps.app.goo.gl/wstKi561bK7uSRZC8"
-        width="600" 
-        height="450" 
-        loading="lazy">
+        width="600"
+        height="450"
+        loading="lazy"
+        title="Map showing the rafting company location">
       </iframe>
     </section>
-
 
     <!-- EMPLOYEES -->
     <section class="employees">
       <h2>Meet Our Team</h2>
 
       <figure>
-        <img src="images/ceo.jpeg" alt="CEO of Rafting Company" loading="lazy">
+        <img src="images/ceo.jpeg" alt="Eidhan Cuevas, CEO of the rafting company" loading="lazy">
         <figcaption>Eidhan Cuevas - CEO</figcaption>
       </figure>
 
       <figure>
-        <img src="images/yari.jpeg" alt="Manager" loading="lazy">
+        <img src="images/yari.jpeg" alt="Yaritza Ramirez, General Manager" loading="lazy">
         <figcaption>Yaritza Ramirez - General Manager</figcaption>
       </figure>
 
       <figure>
-        <img src="images/ninel.jpeg" alt="Support" loading="lazy">
+        <img src="images/ninel.jpeg" alt="Ninel Nuñez, Customer Support Representative" loading="lazy">
         <figcaption>Ninel Nuñez - Customer Support</figcaption>
       </figure>
 
       <figure>
-        <img src="images/onasi2.jpeg" alt="Guide" loading="lazy" >
-        <figcaption> Onasis Sosa - Lead Guide</figcaption>
+        <img src="images/onasi2.jpeg" alt="Onasis Sosa, Lead White Water Rafting Guide" loading="lazy">
+        <figcaption>Onasis Sosa - Lead Guide</figcaption>
       </figure>
 
     </section>
@@ -90,45 +86,56 @@
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" required>
 
-        <p>Purpose of Message:</p>
+        <fieldset>
+          <legend>Purpose of Message:</legend>
 
-        <label>
-          <input type="radio" name="purpose" value="general" required>
-          General Inquiry
-        </label>
+          <label for="general">
+            <input type="radio" id="general" name="purpose" value="general" required>
+            General Inquiry
+          </label>
 
-        <label>
-          <input type="radio" name="purpose" value="reservation">
-          Reservation Question
-        </label>
+          <label for="reservation">
+            <input type="radio" id="reservation" name="purpose" value="reservation">
+            Reservation Question
+          </label>
 
-        <label>
-          <input type="radio" name="purpose" value="suggestion">
-          Website Suggestion
-        </label>
+          <label for="suggestion">
+            <input type="radio" id="suggestion" name="purpose" value="suggestion">
+            Website Suggestion
+          </label>
+
+        </fieldset>
 
         <label for="message">Message:</label>
         <textarea id="message" name="message" required></textarea>
 
-        <label>
-          <input type="checkbox" name="subscribe">
-          Please subscribe me to the monthly newsletter
+        <label for="subscribe">
+          <input type="checkbox" id="subscribe" name="subscribe">
+          Please subscribe me to the monthly newsletter.
         </label>
 
-        <button type="submit">Send Message</button>
+        <button type="submit">Send Your Message</button>
 
       </form>
     </section>
 
   </main>
 
-  <!-- FOOTER (same as other pages) -->
   <footer>
     <p>© 2026 Rafting Adventure | Eidhan Cuevas</p>
+
     <nav class="socialmedia">
-        <a href="#"><img src="images/facebook.svg" alt="Facebook" width="30" loading="lazy"></a>
-        <a href="#"><img src="images/instagram.svg" alt="Instagram" width="30" loading="lazy"></a>
-        <a href="#"><img src="images/x.svg" alt="Twitter" width="30" loading="lazy"></a>
+      <a href="#">
+        <img src="images/facebook.svg" alt="Facebook" width="30">
+      </a>
+
+      <a href="#">
+        <img src="images/instagram.svg" alt="Instagram" width="30">
+      </a>
+
+      <a href="#">
+        <img src="images/twitter.svg" alt="Twitter" width="30">
+      </a>
     </nav>
   </footer>
 
